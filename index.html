@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="home">
+        <h1>Ankita Mukherjee</h1>
+        <p>First-Year B.Tech Student | CSE (AI & ML)</p>
+        <p>Exploring Technology, Programming and Web Development</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about" class="content-section">
+            <h2>About Me</h2>
+
+            <div class="about-layout">
+                <p>
+                    Hello! I am Ankita Mukherjee, a first-year
+                    B.Tech student pursuing Computer Science
+                    and Engineering with Artificial Intelligence
+                    and Machine Learning.
+
+                    I am interested in exploring technology,
+                    learning programming languages and
+                    understanding how websites are developed.
+                    I enjoy learning new things and improving
+                    my technical skills.
+                </p>
+
+                <img src="profile.svg"
+                     alt="Illustrated profile avatar">
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="content-section">
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>C Programming Basics</li>
+                <li>Python Basics</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="get">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required minlength="2">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="age">Age</label>
+                <input type="number" id="age"
+                       name="age"
+                       placeholder="Enter your age"
+                       min="13" max="100"
+                       required>
+
+                <label for="message">Message</label>
+                <textarea id="message"
+                          name="message"
+                          rows="4"
+                          placeholder="Write your message"
+                          required minlength="5"></textarea>
+
+                <button type="submit">Send</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Ankita Mukherjee.
+        Made with HTML and CSS.</p>
+    </footer>
+
+</body>
+</html>
