@@ -1,8 +1,7 @@
 # My Personal Profile Website
 
 ## About
-This is a one-page personal profile website
-created using HTML and CSS.
+I created this personal profile website as a part of my HTML and CSS assessment. it gives a brief description about me ,my skills. I used HTML to create the structure and CSS to design the web page.
 
 ## Technologies Used
 - HTML5
@@ -18,15 +17,6 @@ created using HTML and CSS.
 - External CSS stylesheet
 
 ## Reflection
-
-When I type a URL, the browser first identifies
-the domain name. It then uses DNS to find the
-IP address of the website's server. The browser
-sends a request to the server, which responds
-with the required webpage files. Finally, the
-browser processes the HTML and CSS and displays
-the webpage on the screen.
-
+While creating this website, I learned how to use HTML and CSS to build and design a webpage. I practised adding different sections, creating a navigation bar and styling the content. I faced a few difficulties along the way, but solving them helped me understand the basics of web development better. Overall, it was a good learning experience.
 ## Screenshots
-Add screenshots of the completed website and
-the CSS box model here.
+Screenshots of my completed web page and CSS box model are attached.
